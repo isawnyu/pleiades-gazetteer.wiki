@@ -1,3 +1,3 @@
 Welcome to the pleiades-gazetteer wiki!
 
-[Deliverables](Deliverables)
+[Deliverables](deliverables/index)
