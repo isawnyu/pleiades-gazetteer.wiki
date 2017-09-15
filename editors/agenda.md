@@ -18,6 +18,8 @@ Last update: 2017-09-15
 
 ## Review list
 
+## Masthead and blog updates for new reviewers and editors
+
 ## Location-to-place upgrades
 
 Work in progress: 
