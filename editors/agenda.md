@@ -12,6 +12,14 @@ Last update: 2017-09-15
 
 ## Geocollider
 
+A placename+location reconciliation service for Pleiades, written by @ryanfb.
+
+Concerns/Todo:
+
+ - Testing: CSV file upload
+ - Testing: OpenRefine reconciliation service
+ - Hosting
+
 ## Privacy
 
 ## Trismegistos Geo
