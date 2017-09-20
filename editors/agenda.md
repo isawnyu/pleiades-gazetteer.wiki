@@ -22,6 +22,15 @@ Concerns/Todo:
 
 ## Privacy
 
+The Pleiades [privacy letter](https://pleiades.stoa.org/docs/policies/privacy/) is out-of-date. It needs to be reviewed and brought up to date; probably we should retire it and write a new "privacy policy" document to go in its place. Getting this done will require us to take some policy positions and perhaps make technical changes accordingly. Some possible concerns include:
+
+ - HTTPS vs. HTTP
+ - Google Analytics
+ - Third-party Javascript libraries?
+ - Server logs capture and retention
+ - Cookies
+ - Public/Community Privacy policy (outdated)
+
 ## Trismegistos Geo
 
 ## Review list
