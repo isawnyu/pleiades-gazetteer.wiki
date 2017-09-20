@@ -12,7 +12,7 @@ Last update: 2017-09-15
 
 ## Geocollider
 
-A placename+location reconciliation service for Pleiades, written by @ryanfb.
+A placename+location reconciliation service for Pleiades, written by @ryanfb. More info: ["Introducing Geocollider" on the *Pleiades News Blog.*](https://pleiades.stoa.org/news/blog/introducing-geocollider)
 
 Concerns/Todo:
 
