@@ -29,7 +29,17 @@ The Pleiades [privacy letter](https://pleiades.stoa.org/docs/policies/privacy/) 
  - Third-party Javascript libraries?
  - Server logs capture and retention
  - Cookies
- - Public/Community Privacy policy (outdated)
+ - Public/Community Privacy policy (outdated)  
+
+## PeriodO and Pleiades
+
+As we approach a new version of the PeriodO client that will permit the creation of referenceable user-generated collections, which will make it possible for Pleiades to manage a definitive and updatable period list within PeriodO, we should start talking about how the existing vocabulary can be cleaned up and how we should manage new additions (cf. the request for periods for the Islamic western Mediterranean). Who should be allowed to make these, and what should our documentation standards be, since Pleiades itself is acting as an authority? This will be especially important in the near future for two reasons: the collection of periods for the Near East that Müge is working on, which we will want to incorporate into the PeriodO collection; and the potential collaboration with the Aga Khan archive, which PeriodO has also approached for period information.
+
+Specific items:
+-- guidelines for adding new periods (user and reviewer documentation)
+-- links to PeriodO documentation for how to do this (will be improved with client update)
+-- status check on Müge periods
+-- conversation about Aga Khan periods  
 
 ## Trismegistos Geo
 
