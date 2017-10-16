@@ -96,3 +96,9 @@ Criteria for identifying/modifying via script
 ## Guidelines: a textually-attested name with multiple possible (tentative) archaeologically-attested locations
 
 i.e., there are multiple, discrete archaeological sites whose ancient name is not conclusively proved and any of them (or none) may have been a place mentioned by name in a surviving ancient text.
+
+## Connections
+
+ - connection type for relationships between a city and its fortifications?
+
+## Shipwrecks?
