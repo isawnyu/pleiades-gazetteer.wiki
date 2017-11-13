@@ -2,7 +2,7 @@
 
 Fall Semester 2017
 
-Last update: 2017-09-15
+Last update: 2017-11-13
 
 ## Fall schedules:
 
@@ -102,3 +102,11 @@ i.e., there are multiple, discrete archaeological sites whose ancient name is no
  - connection type for relationships between a city and its fortifications?
 
 ## Shipwrecks?
+
+## Chinese periodization
+
+ISAW Libraries has requested Chinese dynasties be added to time periods collection. Lex Berman and Ruth Mostern have recommended:
+
+ * [DDBC Time Authority](http://authority.dila.edu.tw/time/) (for accuracy)
+ * "[a quick list of reign periods to mess with locally from Ci Hai appendix](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/SC7AOU)"
+ * "It would be ideal, especially for the earlier periods, for someone working on imperial China to use reign periods rather than dynasties"
