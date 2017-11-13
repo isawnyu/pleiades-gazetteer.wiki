@@ -120,3 +120,7 @@ ISAW Libraries has requested Chinese dynasties be added to time periods collecti
  * [DDBC Time Authority](http://authority.dila.edu.tw/time/) (for accuracy)
  * "[a quick list of reign periods to mess with locally from Ci Hai appendix](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/SC7AOU)"
  * "It would be ideal, especially for the earlier periods, for someone working on imperial China to use reign periods rather than dynasties"
+
+## Datahub
+
+Reclaim [Pleiades account on datahub.io](https://old.datahub.io/dataset/pleiades) and bring it back under curation.
