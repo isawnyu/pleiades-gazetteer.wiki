@@ -74,7 +74,17 @@ Deprecate/withdraw? #282
 
 ## Potential Aga Khan collaboration
 
+ * a meeting has been scheduled at MIT in January, immediately following AIA/SCS. Elliott, Holman, Moss, Robinson to attend.
+
 ## Bibliography cleanup and enhancements
+
+ * standardize DARMC citations (done)
+ * standardize Wikipedia citations (done - but citation guide needs update)
+ * standardize short title usage in the Pleiades Zotero library
+   * ~250 works are missing short titles entirely
+   * create new guidance document for the zotero library?
+   * align legacy citations in Pleiades to zotero library, filling in the missing blanks where necessary (this will probably also involving putting missing works into the Zotero library)
+ * standardize existing citations for other standard works like PECS, New Pauly, etc.
 
 ## Roman province cleanup/disambiguation
 
