@@ -5,6 +5,6 @@ As a Pleiades Managing Editor, I can use an Ansible script to:
 
 The README file associated with the Ansible script will have complete and up-to-date guidance for performing these tasks.
 
-## Epic tag for issue tracker:
+## Stories and tasks:
 
-[epic: ansible](https://github.com/isawnyu/pleiades-gazetteer/labels/epic%3A%20ansible)
+Label is [epic: ansible](https://github.com/isawnyu/pleiades-gazetteer/labels/epic%3A%20ansible)
