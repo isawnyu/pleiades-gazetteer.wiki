@@ -10,7 +10,8 @@ For planning purposes, here is the task list we used [the last time we did a ser
  - [ ] review code on production server to find any cases where a bugfix or feature enhancement branch has been checked out; inspect corresponding repos and perform merge/PR/release and deploy to legacy server as necessary 
  - [ ] verify developer logins and sudo on the new box; get tummy help to fix as necessary
  - [ ] install and verify prerequisites for running our ansible setup; **update pleiades.ansible documentation to reflect these steps**
- - [ ] run and verify pleiades.ansible to deploy the full server (iterate as necessary); **update pleiades.ansible documentation to reflect these steps**
+ - [ ] identify components, products, and other aspects that need upgrade or change in order to run under Ubuntu 20.04 LTS; make and test changes accordingly but **do not push to production**
+ - [ ] run and verify pleiades.ansible to deploy the new full server (iterate as necessary); **update pleiades.ansible documentation to reflect these steps**
  - [ ] copy over the production database and blob content
  - [ ] get key members of the isaw community to test and verify
  - [ ] get another developer not so far involved to do a configuration and security audit
